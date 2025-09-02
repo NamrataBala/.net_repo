@@ -1,0 +1,15 @@
+/Users/namratabala/my-app/MyConsoleApp/bin/Debug/net9.0/MyConsoleApp
+/Users/namratabala/my-app/MyConsoleApp/bin/Debug/net9.0/MyConsoleApp.deps.json
+/Users/namratabala/my-app/MyConsoleApp/bin/Debug/net9.0/MyConsoleApp.runtimeconfig.json
+/Users/namratabala/my-app/MyConsoleApp/bin/Debug/net9.0/MyConsoleApp.dll
+/Users/namratabala/my-app/MyConsoleApp/bin/Debug/net9.0/MyConsoleApp.pdb
+/Users/namratabala/my-app/MyConsoleApp/obj/Debug/net9.0/MyConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/namratabala/my-app/MyConsoleApp/obj/Debug/net9.0/MyConsoleApp.AssemblyInfoInputs.cache
+/Users/namratabala/my-app/MyConsoleApp/obj/Debug/net9.0/MyConsoleApp.AssemblyInfo.cs
+/Users/namratabala/my-app/MyConsoleApp/obj/Debug/net9.0/MyConsoleApp.csproj.CoreCompileInputs.cache
+/Users/namratabala/my-app/MyConsoleApp/obj/Debug/net9.0/MyConsoleApp.sourcelink.json
+/Users/namratabala/my-app/MyConsoleApp/obj/Debug/net9.0/MyConsoleApp.dll
+/Users/namratabala/my-app/MyConsoleApp/obj/Debug/net9.0/refint/MyConsoleApp.dll
+/Users/namratabala/my-app/MyConsoleApp/obj/Debug/net9.0/MyConsoleApp.pdb
+/Users/namratabala/my-app/MyConsoleApp/obj/Debug/net9.0/MyConsoleApp.genruntimeconfig.cache
+/Users/namratabala/my-app/MyConsoleApp/obj/Debug/net9.0/ref/MyConsoleApp.dll
